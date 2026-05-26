@@ -1,17 +1,27 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Tab 3
+      Storage
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 3</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <ion-label position="floating" style="font-size: 24px;">Nombre:</ion-label>
+  <ion-input [(ngModel)]="Nombre" style="font-size: 24px;" placeholder="Nombre"></ion-input>
 
-  <app-explore-container name="Tab 3 page"></app-explore-container>
+  <ion-label position="floating" style="font-size: 24px;">Edad:</ion-label>
+  <ion-input [(ngModel)]="Edad" style="font-size: 24px;" placeholder="Edad"></ion-input>
+
+  <ion-label position="floating" style="font-size: 24px;">Ciudad:</ion-label>
+  <ion-input [(ngModel)]="Ciudad" style="font-size: 24px;" placeholder="Ciudad"></ion-input>
+
+  <ion-button expand="full" (click)="save()">Guardar nombre</ion-button>
+  <ion-button expand="full" (click)="load()">Cargar nombre</ion-button>
+
+  <p *ngIf="Nombre && Edad && Ciudad">
+    <br>Hola {{ Nombre }}, tu nombre es {{ Nombre }}
+    <br>Edad guardada: {{ Edad }}
+    <br>Ciudad guardada: {{ Ciudad }}
+  </p>
 </ion-content>

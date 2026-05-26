@@ -1,0 +1,33 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>SQL</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-label [(ngModel)]="newNombre" position="floating" style="font-size: 24px;">Nombre:</ion-label>
+  <ion-input  style="font-size: 24px;" placeholder="Nombre"></ion-input>
+
+  <ion-label [(ngModel)]="newEdad" position="floating" style="font-size: 24px;">Edad:</ion-label>
+  <ion-input  style="font-size: 24px;" placeholder="Edad"></ion-input>
+
+  <ion-label [(ngModel)]="newCiudad" position="floating" style="font-size: 24px;">Ciudad:</ion-label>
+  <ion-input  style="font-size: 24px;" placeholder="Ciudad"></ion-input>
+
+  <ion-button onclick="addPersona()">
+    <ion-icon name="bookmark-outline" size="large"></ion-icon>
+    Guardar
+  </ion-button>
+  <ion-button onclick="deletePersona()">
+    <ion-icon name="trash-outline" size="large"></ion-icon>
+    Eliminar
+  </ion-button>
+  <ion-button onclick="">
+    <ion-icon name="pencil-outline" size="large"></ion-icon>
+    Modificar
+  </ion-button>
+  <ion-button onclick="loadPersonas()">
+    <ion-icon name="book-outline" size="large"></ion-icon>
+    Leer
+  </ion-button>
+</ion-content>
